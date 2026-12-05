@@ -9,7 +9,7 @@ on a signed watchlist whose prices stay live from CoinGecko.
 Built for the Superteam Earn **Long Tail: Seeker Mobile Apps with CoinGecko Data** track. Scaffolded with
 `npx solana-mobile@latest create` (template: Expo Kit Wallet); all app features are new work from 5 Dec 2026.
 
-> Download the APK: **<APK_RELEASE_URL>** (GitHub release `v1.0.0`, `seekscan-1.0.0.apk`, arm64-v8a + x86_64, installable on a Seeker or any Android 8+ phone or emulator).
+> Download the APK: **https://github.com/fillcheck-dev/seekscan/releases/download/v1.0.0/seekscan-1.0.0.apk** (GitHub release `v1.0.0`, `seekscan-1.0.0.apk`, arm64-v8a + x86_64, installable on a Seeker or any Android 8+ phone or emulator).
 
 ## What it does
 
