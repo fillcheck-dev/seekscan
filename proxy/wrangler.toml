@@ -1,0 +1,4 @@
+name = "seekscan-cg-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+# Secret (never in this file): npx wrangler secret put COINGECKO_API_KEY
